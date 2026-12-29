@@ -2,13 +2,11 @@ import { lazy } from "react";
 import { createBrowserRouter } from "react-router";
 
 import { AppShell } from "@/components/layout/app-shell";
+import { OverviewPage } from "@/pages/overview";
 import { RequireAuth } from "@/components/layout/require-auth";
 import { RequireRole } from "@/components/layout/require-role";
 
-/** 页面按路由懒加载：首屏只加载当前页，业务页面变多后不会把首包撑大。 */
-const OverviewPage = lazy(() =>
-  import("@/pages/overview").then((m) => ({ default: m.OverviewPage })),
-);
+/** 非首屏页面按路由懒加载；概览页作为首页直接进入首包，避免首次打开时闪现骨架。 */
 const DesignSystemPage = lazy(() =>
   import("@/pages/design-system").then((m) => ({ default: m.DesignSystemPage })),
 );
