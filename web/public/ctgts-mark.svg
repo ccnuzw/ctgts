@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">CTGTS</title>
+  <desc id="desc">以谷穗和流通节点构成的粮食贸易供应链图标</desc>
+  <rect width="64" height="64" rx="16" fill="#202020"/>
+  <g fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 49V20"/>
+    <path d="M32 25c-7 0-11-4-12-10 7 0 11 4 12 10Z" fill="#ffffff" stroke="none"/>
+    <path d="M32 33c-7 0-11-4-12-10 7 0 11 4 12 10Z" fill="#ffffff" stroke="none"/>
+    <path d="M32 41c-7 0-11-4-12-10 7 0 11 4 12 10Z" fill="#ffffff" stroke="none"/>
+    <path d="M32 25c7 0 11-4 12-10-7 0-11 4-12 10Z" fill="#ffffff" stroke="none"/>
+    <path d="M32 33c7 0 11-4 12-10-7 0-11 4-12 10Z" fill="#ffffff" stroke="none"/>
+    <path d="M32 41c7 0 11-4 12-10-7 0-11 4-12 10Z" fill="#ffffff" stroke="none"/>
+    <path d="M17 49h30"/>
+    <circle cx="17" cy="49" r="3" fill="#ffffff" stroke="none"/>
+    <circle cx="47" cy="49" r="3" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

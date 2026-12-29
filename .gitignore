@@ -1,0 +1,52 @@
+# 系统与编辑器
+.DS_Store
+*.swp
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# 本地临时归档（不参与开发或发布）
+/backup/
+
+# 运行时产物
+*.log
+*.pid
+bin/
+backend/bin/
+backend/data/
+backend/tmp/
+web/dist/
+web/node_modules/
+node_modules/
+dist/
+tmp/
+
+# 构建与测试产物
+*.test
+*.out
+*.prof
+coverage/
+backend/coverage/
+web/coverage/
+web/.vite/
+
+# 升级前的数据库备份（大文件，不进版本库）
+backups/
+
+# 本地私有配置与密钥
+.env
+.env.*
+# 模板要进版本库，否则别人不知道要配哪些项
+!.env.example
+backend/configs/*.local.yaml
+
+# 线上观测原文与令牌
+.traces/
+
+# AI 工作记忆与本地设置（不进版本库）
+/.agents/
+.workbuddy/
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+*.code-workspace
